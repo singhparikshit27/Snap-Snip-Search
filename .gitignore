@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+
+# Runtime outputs
+*.wav
+*.png
+outputs/
+output/
+
+# Editor
+tempCodeRunnerFile.py
+.vscode/
